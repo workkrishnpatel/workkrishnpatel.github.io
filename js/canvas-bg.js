@@ -5,7 +5,7 @@
   const ctx = canvas.getContext("2d", { alpha: true });
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  const MATH_GLYPHS = ["?", "?", "?", "?", "?", "?", "?", "?"];
+  const MATH_GLYPHS = ["∑", "∫", "∂", "λ", "∇", "π", "∞", "θ"];
   const CYAN = "56, 189, 248";
   const PURPLE = "129, 140, 248";
 

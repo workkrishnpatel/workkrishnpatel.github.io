@@ -41,8 +41,13 @@
           <span class="typed-caret" aria-hidden="true"></span>
         </p>
         <p class="hero-lede">
-          Translating rigorous mathematical theory into predictive models, deep learning systems, and analytics that ship.
+          Translating rigorous mathematical theory into predictive models, experiment design, risk scorecards, and operations analytics that ship.
         </p>
+        <ul class="hero-stats" aria-label="Portfolio highlights">
+          <li><strong>40+</strong><span>public GitHub projects</span></li>
+          <li><strong>A/B + ML</strong><span>from experiments to models</span></li>
+          <li><strong>IIT Bombay</strong><span>M.Sc. Mathematics</span></li>
+        </ul>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">Explore Projects</a>
           <a class="btn btn-ghost" href="./assets/resume.pdf" download>Download Resume</a>
@@ -51,14 +56,14 @@
 
       <div class="hero-portrait" id="portrait-stage">
         <div class="orbit orbit-a" aria-hidden="true">
-          <span class="orbit-node" data-glyph="?"></span>
-          <span class="orbit-node" data-glyph="?"></span>
+          <span class="orbit-node" data-glyph="λ"></span>
+          <span class="orbit-node" data-glyph="∑"></span>
           <span class="orbit-node"></span>
         </div>
         <div class="orbit orbit-b" aria-hidden="true">
-          <span class="orbit-node" data-glyph="?"></span>
+          <span class="orbit-node" data-glyph="π"></span>
           <span class="orbit-node"></span>
-          <span class="orbit-node" data-glyph="?"></span>
+          <span class="orbit-node" data-glyph="∇"></span>
         </div>
         <div class="aura-ring" aria-hidden="true"></div>
         <div class="portrait-frame" id="portrait-frame">
@@ -81,13 +86,14 @@
             every model starts from assumptions, every pipeline from measurable signal.
           </p>
           <p>
-            Across my public work I build end-to-end systems-computer vision for industrial inspection, AutonoML agents,
-            RAG explainers over experiment logs and legal contracts, forecasting stacks, and deep sequence models for
-            anomaly detection-then ship them as interactive Streamlit apps.
+            The public GitHub work now spans two tracks. The first is applied analytics: A/B tests with SRM checks,
+            churn and CLV save programs, delivery-time and volume forecasts, and hospital, airline, and retail operations
+            cases that end in a budgeted decision. The second is machine learning systems: computer vision, AutoML and
+            EDA agents, RAG explainers, credit-risk scorecards, AML ranking, and deep sequence models.
           </p>
           <p>
-            The through-line is simple: turn mathematical clarity into reliable, inspectable machine learning that
-            people can actually use.
+            The through-line is simple: turn mathematical clarity into reliable, inspectable analysis that people can
+            actually use, from experiment health to expected loss to a staffing or capital plan.
           </p>
         </article>
         <aside class="glass-panel education-card">
@@ -117,13 +123,16 @@
       </div>
       <div class="skills-grid">
         <article class="glass-panel skill-card">
-          <div class="skill-icon" aria-hidden="true">?</div>
+          <div class="skill-icon" aria-hidden="true">∑</div>
           <h3>Mathematics &amp; Quantitative Theory</h3>
           <ul class="skill-tags">
             <li>Linear Algebra</li>
             <li>Calculus</li>
             <li>Probability &amp; Statistics</li>
             <li>Optimization</li>
+            <li>Linear Programming</li>
+            <li>A/B Testing</li>
+            <li>Time Series</li>
             <li>Discrete Math</li>
           </ul>
         </article>
@@ -140,11 +149,13 @@
             <li>XGBoost</li>
             <li>LangChain</li>
             <li>OpenCV</li>
+            <li>SHAP</li>
+            <li>JavaScript</li>
             <li>Jupyter Notebook</li>
           </ul>
         </article>
         <article class="glass-panel skill-card">
-          <div class="skill-icon" aria-hidden="true">?</div>
+          <div class="skill-icon" aria-hidden="true">◈</div>
           <h3>Tools &amp; Visualization</h3>
           <ul class="skill-tags">
             <li>Git</li>
@@ -153,6 +164,7 @@
             <li>LaTeX</li>
             <li>Streamlit</li>
             <li>FAISS</li>
+            <li>PuLP</li>
             <li>Data Visualization</li>
           </ul>
         </article>
@@ -163,7 +175,14 @@
       <div class="section-head">
         <p class="section-kicker">Projects</p>
         <h2>Featured work from GitHub.</h2>
-        <p class="section-sub">Curated highlights with a live feed of my latest public repositories.</p>
+        <p class="section-sub">Curated highlights from 40+ public repositories, plus a live GitHub feed so newer work appears automatically.</p>
+      </div>
+      <div class="project-filters" id="project-filters" role="tablist" aria-label="Filter featured projects">
+        <button class="filter-chip active" type="button" data-filter="all">All</button>
+        <button class="filter-chip" type="button" data-filter="analytics">Applied Analytics</button>
+        <button class="filter-chip" type="button" data-filter="risk">Risk &amp; Finance</button>
+        <button class="filter-chip" type="button" data-filter="ml">ML &amp; Vision</button>
+        <button class="filter-chip" type="button" data-filter="ai">AI Systems</button>
       </div>
       <div class="projects-grid" id="featured-projects"></div>
       <div class="live-feed">
@@ -172,6 +191,9 @@
           <span class="live-pill" id="projects-status">Loading...</span>
         </div>
         <div class="projects-grid" id="live-projects"></div>
+        <p class="projects-more">
+          <a class="project-link" href="https://github.com/workkrishnpatel?tab=repositories" target="_blank" rel="noopener noreferrer">View all repositories →</a>
+        </p>
       </div>
     </section>
 
